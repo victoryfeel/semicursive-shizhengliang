@@ -1,1 +1,1 @@
-收集梁诗正书法作品
+Collecting Liang Shizheng's calligraphy works
